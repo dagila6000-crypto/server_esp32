@@ -1,0 +1,5 @@
+Local test admin
+
+URL: http://127.0.0.1:8001/admin/
+Username: test
+Password: TestAdmin123!
